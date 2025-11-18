@@ -1,0 +1,19 @@
+@media (max-width: 767px) {
+    .container {
+        width: 100%;
+    }
+
+    #nav .menus,
+    #nav .btns {
+        display: none;
+    }
+
+    #nav {
+        padding: 30px 15px;
+    }
+
+    #nav .bar {
+        display: block;
+    }
+
+}
